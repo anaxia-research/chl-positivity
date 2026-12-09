@@ -2,7 +2,7 @@
 import math, sys
 import numpy as np
 from scipy.special import ive
-KK={2:6,3:4}; CM={2:0.410,3:0.202}; C0={2:8,3:4}
+KK={2:6,3:4}; CM={2:0.19,3:0.202}; C0={2:8,3:4}
 def S(x):  # sum_{k>=1} -log(1-e^{-kx}) exact via eta, valid all x>0
     k=np.arange(1,200)
     if x<2*math.pi:

@@ -1,6 +1,6 @@
 # Constants of the closed-form estimate (Lemmas closed and theta, Proposition tail) for D > 1e8.
 import math
-CM={2:0.410,3:0.202}; KW={2:6,3:4}; RMAX={2:1.23,3:2.08}; C0={2:8,3:4}
+CM={2:0.19,3:0.202}; KW={2:6,3:4}; RMAX={2:1.23,3:2.08}; C0={2:8,3:4}
 for N in (2,3):
     eps=0.15; P=1.3/(4*N*N)/(1-eps*eps*N); s=math.sqrt(P)
     cp=(C0[N]+4)*math.pi/12; al=cp/(2*math.pi*P)

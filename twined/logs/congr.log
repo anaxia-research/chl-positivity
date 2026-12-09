@@ -1,0 +1,5 @@
+N 2 charges 2661 congruence failures 0
+N 3 charges 5168 congruence failures 0
+N 2 charges 2661 failures of d_* = d_{*,g} (mod 8): 0
+N 2 charges with d_* - d_{*,g} = 8 (mod 16): 225
+first such charge: (Q^2, P^2, Q.P) = (1, 8, 1) D = 7 d_* = 233080 d_*g = 0

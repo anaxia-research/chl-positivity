@@ -1,5 +1,5 @@
 # Kronecker-substitution engine for numerators E_{m+1} = g A phi_m
-import sys, math, time; sys.path.insert(0,'/tmp/claude-0/-home-user/e761e78e-04a9-5d22-97e1-0a0fe4aaf27f/scratchpad/code')
+import sys, math, time; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from chl import CHL, S, fmpq_poly, fmpq
 from fastinit import FastCHL
 from flint import fmpz_poly
