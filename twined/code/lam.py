@@ -3,7 +3,7 @@
 import math, pickle, os
 import numpy as np
 HERE=os.path.dirname(os.path.abspath(__file__))
-ACONST={2:11.5,3:6.7}; C0={2:8,3:4}
+ACONST={2:15.5,3:7.7}; C0={2:8,3:4}
 _T={}
 def table(t):
     if t in _T: return _T[t]

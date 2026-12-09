@@ -1,0 +1,4 @@
+(1) Lefschetz formula for 6A = (1/6)phi01 + T_6A phi_-2,1 through q^4: True
+(2) identities for -1 <= D <= 20000: True
+(3) Psi_{3,1} = H_1 phi_-2,1 and Psi_{3,3} = H_3 phi_-2,1 for -1 <= D <= 1600 (3204 values): True
+all integral: True

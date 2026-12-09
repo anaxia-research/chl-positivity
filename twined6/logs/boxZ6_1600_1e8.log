@@ -1,0 +1,27 @@
+m 1 boxes 18 split 0 certified 2.500 fails 0 {(1.3, 0.15): 18, (1.3, 0.5): 0} 0s
+m 2 boxes 36 split 0 certified 2.500 fails 0 {(1.3, 0.15): 36, (1.3, 0.5): 0} 0s
+m 3 boxes 54 split 0 certified 2.500 fails 0 {(1.3, 0.15): 54, (1.3, 0.5): 0} 0s
+m 500 boxes 7122 split 94 certified 2.500 fails 0 {(1.3, 0.15): 7075, (1.3, 0.5): 47} 7s
+m 1000 boxes 11980 split 94 certified 2.500 fails 0 {(1.3, 0.15): 11933, (1.3, 0.5): 47} 13s
+m 1500 boxes 16085 split 94 certified 2.500 fails 0 {(1.3, 0.15): 16038, (1.3, 0.5): 47} 17s
+m 2000 boxes 19637 split 94 certified 2.500 fails 0 {(1.3, 0.15): 19590, (1.3, 0.5): 47} 21s
+m 2500 boxes 22816 split 94 certified 2.500 fails 0 {(1.3, 0.15): 22769, (1.3, 0.5): 47} 25s
+m 3000 boxes 25816 split 94 certified 2.500 fails 0 {(1.3, 0.15): 25769, (1.3, 0.5): 47} 28s
+m 3500 boxes 28363 split 94 certified 2.500 fails 0 {(1.3, 0.15): 28316, (1.3, 0.5): 47} 31s
+m 4000 boxes 30863 split 94 certified 2.500 fails 0 {(1.3, 0.15): 30816, (1.3, 0.5): 47} 34s
+m 4500 boxes 33074 split 94 certified 2.500 fails 0 {(1.3, 0.15): 33027, (1.3, 0.5): 47} 37s
+m 5000 boxes 35074 split 94 certified 2.500 fails 0 {(1.3, 0.15): 35027, (1.3, 0.5): 47} 39s
+m 5500 boxes 37074 split 94 certified 2.500 fails 0 {(1.3, 0.15): 37027, (1.3, 0.5): 47} 42s
+m 6000 boxes 38759 split 94 certified 2.500 fails 0 {(1.3, 0.15): 38712, (1.3, 0.5): 47} 44s
+m 6500 boxes 40259 split 94 certified 2.500 fails 0 {(1.3, 0.15): 40212, (1.3, 0.5): 47} 45s
+m 7000 boxes 41759 split 94 certified 2.500 fails 0 {(1.3, 0.15): 41712, (1.3, 0.5): 47} 47s
+m 7500 boxes 43095 split 94 certified 2.500 fails 0 {(1.3, 0.15): 43048, (1.3, 0.5): 47} 49s
+m 8000 boxes 44095 split 94 certified 2.500 fails 0 {(1.3, 0.15): 44048, (1.3, 0.5): 47} 50s
+m 8500 boxes 45095 split 94 certified 2.500 fails 0 {(1.3, 0.15): 45048, (1.3, 0.5): 47} 51s
+m 9000 boxes 45966 split 94 certified 2.500 fails 0 {(1.3, 0.15): 45919, (1.3, 0.5): 47} 52s
+m 9500 boxes 46466 split 94 certified 2.500 fails 0 {(1.3, 0.15): 46419, (1.3, 0.5): 47} 53s
+m 10000 boxes 46966 split 94 certified 2.500 fails 0 {(1.3, 0.15): 46919, (1.3, 0.5): 47} 53s
+m 10500 boxes 46966 split 94 certified 2.500 fails 0 {(1.3, 0.15): 46919, (1.3, 0.5): 47} 53s
+m 11000 boxes 46966 split 94 certified 2.500 fails 0 {(1.3, 0.15): 46919, (1.3, 0.5): 47} 53s
+m 11500 boxes 46966 split 94 certified 2.500 fails 0 {(1.3, 0.15): 46919, (1.3, 0.5): 47} 53s
+Dlo 1600.0 Dbig 100000000.0 safety 2.5 families {(1.3, 0.15): 1.78, (1.3, 0.5): 1.93} boxes 46966 split boxes 94 certified margin 2.5000022298199838 fails 0 use {(1.3, 0.15): 46919, (1.3, 0.5): 47}

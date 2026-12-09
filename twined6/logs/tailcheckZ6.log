@@ -1,0 +1,3 @@
+P 0.1095660 s 0.2340576 alpha 3.0423 K 7.1979 b 14.4033 (Rmax 1.7800)
+Theta^2: m>=100 0.91233, m<=99 0.44202 -> Theta 0.95516 <= theta 0.956
+gamma 0.7253; at D=1e8: positivity margin 1239.0, 0.97-power margin 299.4 (both increase with D)

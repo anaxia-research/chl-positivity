@@ -1,0 +1,2 @@
+N 2 checked 4944 bad 0
+c_N(D) vs c_g(D): [(-1, 2, Fraction(2, 1)), (0, 8, Fraction(4, 1)), (4, -16, Fraction(-8, 1)), (7, -2, Fraction(-2, 1)), (8, 32, Fraction(16, 1)), (12, -64, Fraction(-32, 1)), (15, 2, Fraction(2, 1)), (16, 112, Fraction(56, 1)), (20, -192, Fraction(-96, 1)), (23, -4, Fraction(-4, 1)), (24, 320, Fraction(160, 1))]

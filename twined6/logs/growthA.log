@@ -1,0 +1,7 @@
+r 0 A*_r (D<=20000, terms with weight > e^-800) = 36.290781
+r 1 A*_r (D<=20000, terms with weight > e^-800) = 22.848997
+r 2 A*_r (D<=20000, terms with weight > e^-800) = 27.757355
+r 3 A*_r (D<=20000, terms with weight > e^-800) = 27.127132
+r 4 A*_r (D<=20000, terms with weight > e^-800) = 27.757355
+r 5 A*_r (D<=20000, terms with weight > e^-800) = 22.848997
+Dcut 588.1  eps 4.439e-145  max_r A*_r <= 36.290781
